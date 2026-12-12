@@ -13,7 +13,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
 |   1 | Minh   | Bổ sung | Bổ sung | 0–4       | Trưởng nhóm; ghép bài, quản lý repo |
-|   2 | Dương  | Bổ sung | Bổ sung | 4–9       | Giữ guideline; ghi quyết định vào `QUYET_DINH.md` |
+|   2 | Phạm Vũ Tùng Dương | 2A202603319 | markettb89@gmail.com | 4–9       | Giữ guideline; ghi quyết định vào `QUYET_DINH.md` |
 |   3 | Hiếu   | Bổ sung | Bổ sung | 9–15      | Giữ sổ ID; cập nhật `SO_ID.csv` |
 |   4 | Sơn    | 2A202603098 | 0917077890son@gmail.com | 15–24     | QC; kiểm hướng/kích thước, ghi `KIEM_CHEO.md`, tổng hợp báo cáo nhóm |
 
