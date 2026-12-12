@@ -1,6 +1,7 @@
 # Biên bản kiểm chéo
 
 | Phase | Người kiểm → chủ khúc | Frame | Vật | Vấn đề | Đã sửa |
-|---|---|---:|---|---|---|
-| Phase 1 | Hiếu (STT 3) → Sơn (STT 4) | 15 | Toàn bộ frame gối | File của Hiếu có 13 cuboid, file của Sơn có 12 cuboid; nhiều khối chưa ghép được theo vị trí khi đối chiếu tự động. Cần mở frame 15 trong CVAT để xác định vật nào bị thiếu hoặc bị gán lệch. | Chưa sửa |
-| Phase 1 | Hiếu (STT 3) → Sơn (STT 4) | 15 | Một số Car/Pedestrian | Một số cặp khối gần nhau có chênh lệch kích thước hoặc hướng theo kiểm tra tự động. Cần đối chiếu point cloud và ảnh camera để xác định cuboid đúng. | Chưa sửa |
+|---|---|---|---|---|---|
+| P1 | Sơn → Hiếu | 15 | Car (x=15.7, y=6.3) | Chỉ Hiếu gán ở frame gối 15; cần đối chiếu ảnh camera và số điểm LiDAR (≥ 10 điểm) | Đã sửa |
+| P1 | Hiếu → Sơn | 15 | 2 Pedestrian (x=50.2, y=-5.9 & x=50.3, y=-6.8) | Chỉ Sơn gán; khoảng cách ~50,5 m vượt phạm vi 40 m theo guideline | Đã sửa |
+| P1 | Sơn → Hiếu | 9–15 | Các vật (Car, Truck, Pedestrian) tại frame 15 | Toàn bộ 10/10 vật khớp ở lần nộp đầu bị lệch hướng ~90° và lệch kích thước > 15% (đảo trục dài/rộng) | Đã sửa |
