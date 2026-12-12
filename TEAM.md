@@ -14,7 +14,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 | --: | ------ | ---- | ----- | ------------ | ------- |
 |   1 | Minh   | Bổ sung | Bổ sung | 0–4       | Trưởng nhóm; ghép bài, quản lý repo |
 |   2 | Phạm Vũ Tùng Dương | 2A202603319 | markettb89@gmail.com | 4–9       | Giữ guideline; ghi quyết định vào `QUYET_DINH.md` |
-|   3 | Đào Duy Hiếu | 2A202603235 | Bổ sung | 9–15      | Giữ sổ ID; cập nhật `SO_ID.csv` |
+|   3 | Đào Duy Hiếu | 2A202603235 | duyh2934@gmail.com | 9–15      | Giữ sổ ID; cập nhật `SO_ID.csv` |
 |   4 | Sơn    | 2A202603098 | 0917077890son@gmail.com | 15–24     | QC; kiểm hướng/kích thước, ghi `KIEM_CHEO.md`, tổng hợp báo cáo nhóm |
 
 *(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
