@@ -1,0 +1,21 @@
+gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Truck,Xe buyt/xe tai thung mau trang co bien quang cao chay cung chieu lan giua phia truoc,0,24,1
+2,Car,Hatchback mau xanh reu do dau tien ben trai le duong (huong cung chieu),0,12,1
+3,Car,Mercedes A-Class mau den do thu 2 ben trai le duong (huong nguoc chieu),0,19,1
+4,Car,MPV Volkswagen T4 mau xanh ngoc chay nguoc chieu tren lan trai (nhom chot lop Car),0,22,1
+5,Cyclist,Nguoi phu nu di xe dap nguoc chieu tren lan trai phia truoc xe VW xanh ngoc,0,13,1
+6,Pedestrian,Nam ao thun trang quan den di cung chieu via he phai (gan le duong nhat nhom 5 nguoi),0,11,1
+7,Pedestrian,Nam ao khoac den quan toi di cung chieu via he phai (thu 2 tu le duong nhom 5 nguoi),0,9,1
+8,Pedestrian,Nguoi toc dai ao nau/den di cung chieu via he phai (giua nhom 5 nguoi),0,9,1
+9,Pedestrian,Nam ao xam quan kaki mang tui cheo di cung chieu via he phai (thu 4 nhom 5 nguoi),0,9,1
+10,Pedestrian,Nam ao nau ngan tay quan toi di cung chieu via he phai (ngoai cung ben phai nhom 5 nguoi),0,9,1
+11,Pedestrian,Nguoi mac ao trang sang di cung chieu phia truoc nhom 5 nguoi via he phai (bi che f04 va f11),0,15,1
+12,Pedestrian,Nu toc vang ao sang di cung chieu via he ben trai (ben phai cap 2 nguoi gan tuong),0,18,1
+13,Pedestrian,Nam ao den di cung chieu via he ben trai (sat tuong toa nha),0,18,1
+14,Pedestrian,Nam ao thun xanh navy quan jeans di nguoc chieu via he phai (gan le duong nhat nhom 3 nguoi),0,24,1
+15,Pedestrian,Nam ao thun den quan short ke caro di nguoc chieu via he phai (giua nhom 3 nguoi),0,24,1
+16,Pedestrian,Nam ao so mi ke caro xanh trang di nguoc chieu via he phai (ngoai cung nhom 3 nguoi),0,24,1
+17,Car,Mercedes SLK mui tran mau den do thu 3 ben trai le duong (bi xe VW xanh che f17-f20),4,24,1
+18,Car,"Hatchback mau den do thu 4 ben trai le duong (bi che f10-f17, hien lai f18-f24)",4,24,1
+19,Pedestrian,"Nguoi di bo nguoc chieu phia xa via he phai gan le duong (sau bien tram buyt, bi che f19, f21)",14,24,3
+20,Pedestrian,Nguoi di bo nguoc chieu phia xa via he phai canh nguoi gid 19 (bi che f21-f22),14,24,3
